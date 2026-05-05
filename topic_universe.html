@@ -1,0 +1,495 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Topic Universe — The India Notes</title>
+<style>
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+
+  body {
+    background: #0a0e17;
+    color: #e0e0e0;
+    font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+    overflow: hidden;
+    width: 100vw;
+    height: 100vh;
+  }
+
+  #header {
+    position: fixed;
+    top: 0;
+    left: 0;
+    right: 0;
+    z-index: 10;
+    padding: 20px 32px;
+    background: linear-gradient(180deg, rgba(10,14,23,0.95) 0%, rgba(10,14,23,0) 100%);
+    pointer-events: none;
+  }
+
+  #header h1 {
+    font-size: 22px;
+    font-weight: 600;
+    letter-spacing: -0.3px;
+    color: #ffffff;
+    pointer-events: auto;
+  }
+
+  #header p {
+    font-size: 13px;
+    color: #8892a4;
+    margin-top: 4px;
+  }
+
+  #legend {
+    position: fixed;
+    bottom: 24px;
+    left: 32px;
+    z-index: 10;
+    background: rgba(15, 20, 35, 0.85);
+    backdrop-filter: blur(12px);
+    border: 1px solid rgba(255,255,255,0.08);
+    border-radius: 12px;
+    padding: 16px 20px;
+    max-width: 320px;
+    max-height: 50vh;
+    overflow-y: auto;
+  }
+
+  #legend h3 {
+    font-size: 11px;
+    text-transform: uppercase;
+    letter-spacing: 1.2px;
+    color: #8892a4;
+    margin-bottom: 12px;
+  }
+
+  .legend-item {
+    display: flex;
+    align-items: flex-start;
+    gap: 10px;
+    margin-bottom: 8px;
+    cursor: pointer;
+    padding: 4px 6px;
+    border-radius: 6px;
+    transition: background 0.2s;
+  }
+
+  .legend-item:hover {
+    background: rgba(255,255,255,0.05);
+  }
+
+  .legend-dot {
+    width: 10px;
+    height: 10px;
+    border-radius: 50%;
+    flex-shrink: 0;
+    margin-top: 3px;
+  }
+
+  .legend-label {
+    font-size: 12px;
+    color: #c0c8d8;
+    line-height: 1.4;
+  }
+
+  .legend-count {
+    font-size: 11px;
+    color: #5a6478;
+    margin-left: 4px;
+  }
+
+  #tooltip {
+    position: fixed;
+    display: none;
+    z-index: 20;
+    background: rgba(15, 20, 35, 0.95);
+    backdrop-filter: blur(16px);
+    border: 1px solid rgba(255,255,255,0.12);
+    border-radius: 10px;
+    padding: 14px 18px;
+    max-width: 340px;
+    pointer-events: none;
+    box-shadow: 0 8px 32px rgba(0,0,0,0.4);
+  }
+
+  #tooltip .tt-title {
+    font-size: 14px;
+    font-weight: 600;
+    color: #ffffff;
+    line-height: 1.4;
+    margin-bottom: 8px;
+  }
+
+  #tooltip .tt-meta {
+    font-size: 11px;
+    color: #8892a4;
+    line-height: 1.6;
+  }
+
+  #tooltip .tt-cluster {
+    display: inline-block;
+    font-size: 10px;
+    padding: 2px 8px;
+    border-radius: 4px;
+    margin-top: 8px;
+    color: #fff;
+  }
+
+  #search {
+    position: fixed;
+    top: 20px;
+    right: 32px;
+    z-index: 10;
+  }
+
+  #search input {
+    background: rgba(15, 20, 35, 0.85);
+    backdrop-filter: blur(12px);
+    border: 1px solid rgba(255,255,255,0.1);
+    border-radius: 8px;
+    padding: 8px 14px;
+    color: #e0e0e0;
+    font-size: 13px;
+    width: 220px;
+    outline: none;
+    transition: border-color 0.2s;
+  }
+
+  #search input:focus {
+    border-color: rgba(255,255,255,0.25);
+  }
+
+  #search input::placeholder {
+    color: #5a6478;
+  }
+
+  svg { display: block; }
+
+  .node-circle {
+    cursor: pointer;
+    transition: filter 0.2s;
+  }
+
+  .node-circle:hover {
+    filter: brightness(1.4);
+  }
+
+  .cluster-label {
+    font-size: 11px;
+    font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: 0.8px;
+    fill: rgba(255,255,255,0.25);
+    pointer-events: none;
+    text-anchor: middle;
+  }
+</style>
+</head>
+<body>
+
+<div id="header">
+  <h1>Topic Universe — The India Notes</h1>
+  <p>84 articles by Dharmesh Ba &middot; Explore thematic connections</p>
+</div>
+
+<div id="search">
+  <input type="text" id="searchInput" placeholder="Search articles...">
+</div>
+
+<div id="legend"></div>
+
+<div id="tooltip">
+  <div class="tt-title"></div>
+  <div class="tt-meta"></div>
+  <div class="tt-cluster"></div>
+</div>
+
+<svg id="canvas"></svg>
+
+<script src="https://d3js.org/d3.v7.min.js"></script>
+<script>
+const COLORS = [
+  "#6366f1", "#f59e0b", "#10b981", "#ef4444", "#8b5cf6",
+  "#06b6d4", "#f97316", "#ec4899", "#84cc16", "#14b8a6",
+  "#e11d48", "#7c3aed"
+];
+
+async function init() {
+  const resp = await fetch("topic_universe.json");
+  const data = await resp.json();
+
+  const { nodes, edges } = data;
+  const width = window.innerWidth;
+  const height = window.innerHeight;
+
+  // Build cluster info
+  const clusters = {};
+  nodes.forEach(n => {
+    if (!clusters[n.cluster_id]) {
+      clusters[n.cluster_id] = { label: n.cluster_label, count: 0, color: COLORS[n.cluster_id % COLORS.length] };
+    }
+    clusters[n.cluster_id].count++;
+  });
+
+  // Render legend
+  const legendEl = document.getElementById("legend");
+  let legendHTML = '<h3>Topic Clusters</h3>';
+  Object.keys(clusters).sort((a, b) => a - b).forEach(cid => {
+    const c = clusters[cid];
+    // Shorten label: take first 2 keywords
+    const shortLabel = c.label.split(" / ").slice(0, 2).join(" / ");
+    legendHTML += `
+      <div class="legend-item" data-cluster="${cid}">
+        <div class="legend-dot" style="background:${c.color}"></div>
+        <span class="legend-label">${shortLabel}<span class="legend-count">(${c.count})</span></span>
+      </div>`;
+  });
+  legendEl.innerHTML = legendHTML;
+
+  // SVG setup
+  const svg = d3.select("#canvas")
+    .attr("width", width)
+    .attr("height", height);
+
+  const g = svg.append("g");
+
+  // Zoom
+  const zoom = d3.zoom()
+    .scaleExtent([0.3, 5])
+    .on("zoom", (e) => g.attr("transform", e.transform));
+  svg.call(zoom);
+
+  // Node radius scale
+  const maxHearts = d3.max(nodes, d => d.hearts) || 1;
+  const radiusScale = d3.scaleSqrt()
+    .domain([0, maxHearts])
+    .range([5, 22]);
+
+  // Force simulation
+  const simulation = d3.forceSimulation(nodes)
+    .force("link", d3.forceLink(edges)
+      .id(d => d.id)
+      .distance(d => 120 * (1 - d.similarity))
+      .strength(d => d.similarity * 0.6))
+    .force("charge", d3.forceManyBody()
+      .strength(-180)
+      .distanceMax(400))
+    .force("center", d3.forceCenter(width / 2, height / 2))
+    .force("collision", d3.forceCollide()
+      .radius(d => radiusScale(d.hearts) + 3))
+    .force("x", d3.forceX(width / 2).strength(0.03))
+    .force("y", d3.forceY(height / 2).strength(0.03));
+
+  // Edges
+  const linkGroup = g.append("g");
+  const link = linkGroup.selectAll("line")
+    .data(edges)
+    .join("line")
+    .attr("stroke", d => {
+      const srcCluster = nodes.find(n => n.id === (d.source.id ?? d.source))?.cluster_id;
+      return clusters[srcCluster]?.color || "#333";
+    })
+    .attr("stroke-opacity", d => Math.max(0.03, (d.similarity - 0.4) * 1.5))
+    .attr("stroke-width", d => Math.max(0.5, d.similarity * 2));
+
+  // Glow filter
+  const defs = svg.append("defs");
+  const filter = defs.append("filter").attr("id", "glow");
+  filter.append("feGaussianBlur").attr("stdDeviation", "3").attr("result", "blur");
+  const merge = filter.append("feMerge");
+  merge.append("feMergeNode").attr("in", "blur");
+  merge.append("feMergeNode").attr("in", "SourceGraphic");
+
+  // Nodes
+  const node = g.append("g").selectAll("circle")
+    .data(nodes)
+    .join("circle")
+    .attr("class", "node-circle")
+    .attr("r", d => radiusScale(d.hearts))
+    .attr("fill", d => clusters[d.cluster_id].color)
+    .attr("opacity", 0.85)
+    .attr("filter", "url(#glow)")
+    .call(d3.drag()
+      .on("start", (e, d) => {
+        if (!e.active) simulation.alphaTarget(0.3).restart();
+        d.fx = d.x; d.fy = d.y;
+      })
+      .on("drag", (e, d) => { d.fx = e.x; d.fy = e.y; })
+      .on("end", (e, d) => {
+        if (!e.active) simulation.alphaTarget(0);
+        d.fx = null; d.fy = null;
+      }));
+
+  // Cluster labels
+  const clusterLabels = g.append("g").selectAll("text")
+    .data(Object.entries(clusters))
+    .join("text")
+    .attr("class", "cluster-label")
+    .text(d => d[1].label.split(" / ").slice(0, 2).join(" / "));
+
+  // Shared filter state
+  let activeClusterId = null;  // null = no filter, number = active cluster
+
+  function getVisibleNodes() {
+    if (activeClusterId !== null) {
+      return new Set(nodes.filter(n => n.cluster_id === activeClusterId).map(n => n.id));
+    }
+    return null; // all visible
+  }
+
+  function resetToFilterState() {
+    const visible = getVisibleNodes();
+    if (visible) {
+      node.attr("opacity", n => visible.has(n.id) ? 0.85 : 0.08);
+      link.attr("stroke-opacity", l => {
+        const src = l.source.id ?? l.source;
+        const tgt = l.target.id ?? l.target;
+        return (visible.has(src) && visible.has(tgt))
+          ? Math.max(0.03, (l.similarity - 0.4) * 1.5)
+          : 0.01;
+      });
+    } else {
+      node.attr("opacity", 0.85);
+      link.attr("stroke-opacity", d => Math.max(0.03, (d.similarity - 0.4) * 1.5));
+    }
+  }
+
+  // Tooltip
+  const tooltip = document.getElementById("tooltip");
+  const ttTitle = tooltip.querySelector(".tt-title");
+  const ttMeta = tooltip.querySelector(".tt-meta");
+  const ttCluster = tooltip.querySelector(".tt-cluster");
+
+  node.on("mouseover", (e, d) => {
+    tooltip.style.display = "block";
+    ttTitle.textContent = d.title;
+    ttMeta.innerHTML = `${d.date} &middot; ${d.word_count.toLocaleString()} words &middot; ${d.hearts} &#10084;`;
+    ttCluster.textContent = d.cluster_label;
+    ttCluster.style.background = clusters[d.cluster_id].color;
+
+    const visible = getVisibleNodes();
+
+    // Find connected nodes, scoped to visible set if a cluster is active
+    const connected = new Set();
+    edges.forEach(edge => {
+      const src = edge.source.id ?? edge.source;
+      const tgt = edge.target.id ?? edge.target;
+      if (src === d.id && (!visible || visible.has(tgt))) connected.add(tgt);
+      if (tgt === d.id && (!visible || visible.has(src))) connected.add(src);
+    });
+    connected.add(d.id);
+
+    node.attr("opacity", n => {
+      if (connected.has(n.id)) return 1;
+      if (visible && !visible.has(n.id)) return 0.04;
+      return 0.08;
+    });
+    link.attr("stroke-opacity", l => {
+      const src = l.source.id ?? l.source;
+      const tgt = l.target.id ?? l.target;
+      if (src === d.id || tgt === d.id) {
+        // Only highlight if both ends are in visible set
+        if (visible && (!visible.has(src) || !visible.has(tgt))) return 0.01;
+        return 0.6;
+      }
+      return 0.01;
+    });
+  })
+  .on("mousemove", (e) => {
+    const x = e.clientX + 16;
+    const y = e.clientY - 10;
+    tooltip.style.left = (x + 340 > width ? x - 360 : x) + "px";
+    tooltip.style.top = Math.min(y, height - 120) + "px";
+  })
+  .on("mouseout", () => {
+    tooltip.style.display = "none";
+    resetToFilterState();
+  })
+  .on("click", (e, d) => {
+    if (d.url) window.open(d.url, "_blank");
+  });
+
+  // Legend click to toggle cluster filter
+  document.querySelectorAll(".legend-item").forEach(item => {
+    item.addEventListener("click", () => {
+      const cid = parseInt(item.dataset.cluster);
+
+      // Toggle: click same cluster again to deselect
+      if (activeClusterId === cid) {
+        activeClusterId = null;
+        document.querySelectorAll(".legend-item").forEach(el => el.style.opacity = "1");
+      } else {
+        activeClusterId = cid;
+        // Dim other legend items
+        document.querySelectorAll(".legend-item").forEach(el => {
+          el.style.opacity = parseInt(el.dataset.cluster) === cid ? "1" : "0.35";
+        });
+      }
+
+      resetToFilterState();
+    });
+  });
+
+  // Search — clears cluster filter when typing
+  const searchInput = document.getElementById("searchInput");
+  searchInput.addEventListener("input", () => {
+    const query = searchInput.value.toLowerCase().trim();
+    if (!query) {
+      resetToFilterState();
+      return;
+    }
+    // Clear cluster filter when searching
+    activeClusterId = null;
+    document.querySelectorAll(".legend-item").forEach(el => el.style.opacity = "1");
+    const matches = new Set(nodes.filter(n =>
+      n.title.toLowerCase().includes(query) ||
+      n.cluster_label.toLowerCase().includes(query)
+    ).map(n => n.id));
+
+    node.attr("opacity", n => matches.has(n.id) ? 1 : 0.08);
+    link.attr("stroke-opacity", l => {
+      const src = l.source.id ?? l.source;
+      const tgt = l.target.id ?? l.target;
+      return (matches.has(src) && matches.has(tgt)) ? 0.5 : 0.01;
+    });
+  });
+
+  // Tick
+  simulation.on("tick", () => {
+    link
+      .attr("x1", d => d.source.x)
+      .attr("y1", d => d.source.y)
+      .attr("x2", d => d.target.x)
+      .attr("y2", d => d.target.y);
+
+    node
+      .attr("cx", d => d.x)
+      .attr("cy", d => d.y);
+
+    // Update cluster label positions (centroid of cluster nodes)
+    clusterLabels.attr("x", d => {
+      const cid = parseInt(d[0]);
+      const clusterNodes = nodes.filter(n => n.cluster_id === cid);
+      return d3.mean(clusterNodes, n => n.x);
+    }).attr("y", d => {
+      const cid = parseInt(d[0]);
+      const clusterNodes = nodes.filter(n => n.cluster_id === cid);
+      return d3.mean(clusterNodes, n => n.y) - 30;
+    });
+  });
+
+  // Handle resize
+  window.addEventListener("resize", () => {
+    const w = window.innerWidth;
+    const h = window.innerHeight;
+    svg.attr("width", w).attr("height", h);
+    simulation.force("center", d3.forceCenter(w / 2, h / 2));
+    simulation.alpha(0.3).restart();
+  });
+}
+
+init();
+</script>
+</body>
+</html>

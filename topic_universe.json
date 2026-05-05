@@ -1,0 +1,3171 @@
+{
+  "nodes": [
+    {
+      "id": 0,
+      "title": "Why should you care about Designing for India?",
+      "date": "2021-03-07",
+      "url": "https://newsletter.theindianotes.com/p/why-should-you-care-about-designing",
+      "word_count": 163,
+      "hearts": 8,
+      "cluster_id": 10,
+      "cluster_label": "Chinese / English / Authentic"
+    },
+    {
+      "id": 1,
+      "title": "Designing better user accounts for Indian families",
+      "date": "2021-03-08",
+      "url": "https://newsletter.theindianotes.com/p/designing-better-user-accounts-for",
+      "word_count": 751,
+      "hearts": 17,
+      "cluster_id": 3,
+      "cluster_label": "Cultures / Pet / Saranya"
+    },
+    {
+      "id": 2,
+      "title": "Are human emotions neglected in fintech?",
+      "date": "2021-06-28",
+      "url": "https://newsletter.theindianotes.com/p/fintech-and-emotions",
+      "word_count": 1153,
+      "hearts": 9,
+      "cluster_id": 6,
+      "cluster_label": "Lucky / Delivery / Shipping"
+    },
+    {
+      "id": 3,
+      "title": "Where do Indians invest their money? 💸",
+      "date": "2021-10-14",
+      "url": "https://newsletter.theindianotes.com/p/where-do-indians-invest-their-money",
+      "word_count": 839,
+      "hearts": 17,
+      "cluster_id": 1,
+      "cluster_label": "Insurance / Dowry / Money"
+    },
+    {
+      "id": 4,
+      "title": "Where do Indians borrow money from?",
+      "date": "2021-12-07",
+      "url": "https://newsletter.theindianotes.com/p/where-do-indian-borrow-money-from",
+      "word_count": 1158,
+      "hearts": 8,
+      "cluster_id": 1,
+      "cluster_label": "Insurance / Dowry / Money"
+    },
+    {
+      "id": 5,
+      "title": "Why don't Indians buy enough insurance?",
+      "date": "2022-10-04",
+      "url": "https://newsletter.theindianotes.com/p/why-dont-indians-buy-enough-insurance",
+      "word_count": 1223,
+      "hearts": 10,
+      "cluster_id": 1,
+      "cluster_label": "Insurance / Dowry / Money"
+    },
+    {
+      "id": 6,
+      "title": "Top themes for Indian startups in the coming decade!",
+      "date": "2022-10-11",
+      "url": "https://newsletter.theindianotes.com/p/top-themes-for-indian-startups-in",
+      "word_count": 952,
+      "hearts": 5,
+      "cluster_id": 2,
+      "cluster_label": "Ai / Whatsapp / Product"
+    },
+    {
+      "id": 7,
+      "title": "Why do some women demand dowry from their parents?",
+      "date": "2022-10-18",
+      "url": "https://newsletter.theindianotes.com/p/why-do-some-women-demand-dowry-from",
+      "word_count": 1070,
+      "hearts": 6,
+      "cluster_id": 1,
+      "cluster_label": "Insurance / Dowry / Money"
+    },
+    {
+      "id": 8,
+      "title": "FRND - A tinder for Bharat | UX Deconstruction",
+      "date": "2022-10-25",
+      "url": "https://newsletter.theindianotes.com/p/frnd-a-tinder-for-bharat-ux-deconstruction",
+      "word_count": 786,
+      "hearts": 25,
+      "cluster_id": 3,
+      "cluster_label": "Cultures / Pet / Saranya"
+    },
+    {
+      "id": 9,
+      "title": "How do urban poor make financial decisions?",
+      "date": "2022-11-01",
+      "url": "https://newsletter.theindianotes.com/p/how-do-urban-poor-make-financial",
+      "word_count": 1149,
+      "hearts": 12,
+      "cluster_id": 1,
+      "cluster_label": "Insurance / Dowry / Money"
+    },
+    {
+      "id": 10,
+      "title": "[Discussion #1] WhatsApp & Indians ❤️",
+      "date": "2022-11-04",
+      "url": "https://newsletter.theindianotes.com/p/discussion-1-whatsapp-and-indians",
+      "word_count": 292,
+      "hearts": 7,
+      "cluster_id": 8,
+      "cluster_label": "Upi / Whatsapp / Phonepe"
+    },
+    {
+      "id": 11,
+      "title": "#1 | Thaman - COVID nudged me to cut down on eating out.",
+      "date": "2022-11-08",
+      "url": "https://newsletter.theindianotes.com/p/1-thaman-covid-nudged-me-to-cut-down",
+      "word_count": 2528,
+      "hearts": 2,
+      "cluster_id": 7,
+      "cluster_label": "Food / Series / Cooking"
+    },
+    {
+      "id": 12,
+      "title": "How do online betting apps gain the trust of users?",
+      "date": "2022-11-22",
+      "url": "https://newsletter.theindianotes.com/p/how-do-online-betting-apps-gain-the",
+      "word_count": 1108,
+      "hearts": 11,
+      "cluster_id": 0,
+      "cluster_label": "Seekho / Namma / Namma Yatri"
+    },
+    {
+      "id": 13,
+      "title": "#2 | Smrithi - I love chicken curry, but it has to be secretly sneaked into my home.",
+      "date": "2022-11-24",
+      "url": "https://newsletter.theindianotes.com/p/2-smrithi-i-love-chicken-curry-but",
+      "word_count": 1061,
+      "hearts": 6,
+      "cluster_id": 7,
+      "cluster_label": "Food / Series / Cooking"
+    },
+    {
+      "id": 14,
+      "title": "How are default choices designed in Indian apps?",
+      "date": "2022-11-29",
+      "url": "https://newsletter.theindianotes.com/p/how-are-default-choices-designed",
+      "word_count": 1146,
+      "hearts": 16,
+      "cluster_id": 4,
+      "cluster_label": "Farmers / Choices / Store"
+    },
+    {
+      "id": 15,
+      "title": "#3 | Varun - I order food online for my parents in Mysore from Bangalore",
+      "date": "2022-12-02",
+      "url": "https://newsletter.theindianotes.com/p/3-varun-i-order-food-online-for-my",
+      "word_count": 1871,
+      "hearts": 5,
+      "cluster_id": 7,
+      "cluster_label": "Food / Series / Cooking"
+    },
+    {
+      "id": 16,
+      "title": "Can reels replace ratings on internet?",
+      "date": "2022-12-06",
+      "url": "https://newsletter.theindianotes.com/p/can-reels-replace-ratings-on-internet",
+      "word_count": 1257,
+      "hearts": 4,
+      "cluster_id": 10,
+      "cluster_label": "Chinese / English / Authentic"
+    },
+    {
+      "id": 17,
+      "title": "#4 | Anitha - I order 100% of my groceries on Instamart every single day!",
+      "date": "2022-12-08",
+      "url": "https://newsletter.theindianotes.com/p/4-anitha-i-order-100-of-my-groceries",
+      "word_count": 2077,
+      "hearts": 4,
+      "cluster_id": 7,
+      "cluster_label": "Food / Series / Cooking"
+    },
+    {
+      "id": 18,
+      "title": "Bohni, small merchants and UPI",
+      "date": "2022-12-13",
+      "url": "https://newsletter.theindianotes.com/p/bohni-small-merchants-and-upi",
+      "word_count": 593,
+      "hearts": 11,
+      "cluster_id": 10,
+      "cluster_label": "Chinese / English / Authentic"
+    },
+    {
+      "id": 19,
+      "title": "#5 | Dinesh - Mom and wife decide what to cook and I decide what to order",
+      "date": "2022-12-15",
+      "url": "https://newsletter.theindianotes.com/p/5-dinesh-mom-and-wife-decide-what",
+      "word_count": 1317,
+      "hearts": 1,
+      "cluster_id": 9,
+      "cluster_label": "Shop / Commerce / Businesses"
+    },
+    {
+      "id": 20,
+      "title": "📖 Weekly adda #1",
+      "date": "2022-12-20",
+      "url": "https://newsletter.theindianotes.com/p/weekly-adda-1",
+      "word_count": 636,
+      "hearts": 5,
+      "cluster_id": 8,
+      "cluster_label": "Upi / Whatsapp / Phonepe"
+    },
+    {
+      "id": 21,
+      "title": "#6 | Aravindh - I hide the actual price from my mom when I order food online for her.",
+      "date": "2022-12-22",
+      "url": "https://newsletter.theindianotes.com/p/6-aravindh-i-quote-a-lower-price",
+      "word_count": 1434,
+      "hearts": 5,
+      "cluster_id": 7,
+      "cluster_label": "Food / Series / Cooking"
+    },
+    {
+      "id": 22,
+      "title": "#7 | Vineeta - The Kirana mother and the Swiggy daughter",
+      "date": "2022-12-29",
+      "url": "https://newsletter.theindianotes.com/p/7-vineeta-the-kirana-mother-and-the",
+      "word_count": 1462,
+      "hearts": 3,
+      "cluster_id": 7,
+      "cluster_label": "Food / Series / Cooking"
+    },
+    {
+      "id": 23,
+      "title": "#8 | Akshay - I discover restaurants through Instagram and order their food on Zomato",
+      "date": "2023-01-05",
+      "url": "https://newsletter.theindianotes.com/p/8-akshay-i-discover-restaurants-through",
+      "word_count": 1432,
+      "hearts": 6,
+      "cluster_id": 7,
+      "cluster_label": "Food / Series / Cooking"
+    },
+    {
+      "id": 24,
+      "title": "Weekly Adda #2",
+      "date": "2023-01-10",
+      "url": "https://newsletter.theindianotes.com/p/weekly-adda-2",
+      "word_count": 530,
+      "hearts": 5,
+      "cluster_id": 8,
+      "cluster_label": "Upi / Whatsapp / Phonepe"
+    },
+    {
+      "id": 25,
+      "title": "Animall - An Amazon for Cattle | UX Deconstruction",
+      "date": "2023-01-17",
+      "url": "https://newsletter.theindianotes.com/p/animall-an-amazon-for-cattle-ux-deconstruction",
+      "word_count": 621,
+      "hearts": 13,
+      "cluster_id": 4,
+      "cluster_label": "Farmers / Choices / Store"
+    },
+    {
+      "id": 26,
+      "title": "#9 | Darshil - I couldn't convince my parents to eat plant based meat during Navratri",
+      "date": "2023-01-19",
+      "url": "https://newsletter.theindianotes.com/p/9-darshil-i-couldnt-convince-my-parents",
+      "word_count": 1586,
+      "hearts": 4,
+      "cluster_id": 7,
+      "cluster_label": "Food / Series / Cooking"
+    },
+    {
+      "id": 27,
+      "title": "#10 | Vallari - I prefer having my dinner on the bed than on a dining table",
+      "date": "2023-02-02",
+      "url": "https://newsletter.theindianotes.com/p/10-vallari-we-have-dinners-on-the",
+      "word_count": 1678,
+      "hearts": 2,
+      "cluster_id": 7,
+      "cluster_label": "Food / Series / Cooking"
+    },
+    {
+      "id": 28,
+      "title": "The psychology of tax payments",
+      "date": "2023-02-07",
+      "url": "https://newsletter.theindianotes.com/p/the-psychology-of-tax-payments",
+      "word_count": 1578,
+      "hearts": 11,
+      "cluster_id": 6,
+      "cluster_label": "Lucky / Delivery / Shipping"
+    },
+    {
+      "id": 29,
+      "title": "#11 | Gokul - Paid reviews create mistrust in influencers",
+      "date": "2023-02-14",
+      "url": "https://newsletter.theindianotes.com/p/11-gokul-paid-reviews-create-mistrust",
+      "word_count": 1118,
+      "hearts": 3,
+      "cluster_id": 7,
+      "cluster_label": "Food / Series / Cooking"
+    },
+    {
+      "id": 30,
+      "title": "🕵️‍♀️ UX audit: How Lokal onboards news users.",
+      "date": "2023-02-21",
+      "url": "https://newsletter.theindianotes.com/p/ux-audit-how-lokal-onboards-news",
+      "word_count": 206,
+      "hearts": 6,
+      "cluster_id": 4,
+      "cluster_label": "Farmers / Choices / Store"
+    },
+    {
+      "id": 31,
+      "title": "Fair men don’t lie",
+      "date": "2023-02-28",
+      "url": "https://newsletter.theindianotes.com/p/fair-men-dont-lie",
+      "word_count": 832,
+      "hearts": 14,
+      "cluster_id": 6,
+      "cluster_label": "Lucky / Delivery / Shipping"
+    },
+    {
+      "id": 32,
+      "title": "UX Audit: Paytm vs Google Pay vs PhonePe",
+      "date": "2023-03-07",
+      "url": "https://newsletter.theindianotes.com/p/ux-audit-paytm-vs-google-pay-vs-phonepe",
+      "word_count": 240,
+      "hearts": 21,
+      "cluster_id": 8,
+      "cluster_label": "Upi / Whatsapp / Phonepe"
+    },
+    {
+      "id": 33,
+      "title": "#12 | Swiggy subscription makes food look cheaper",
+      "date": "2023-03-14",
+      "url": "https://newsletter.theindianotes.com/p/12-swiggy-subscription-makes-food",
+      "word_count": 1680,
+      "hearts": 7,
+      "cluster_id": 7,
+      "cluster_label": "Food / Series / Cooking"
+    },
+    {
+      "id": 34,
+      "title": "How to pick the right insights to act upon?",
+      "date": "2023-03-21",
+      "url": "https://newsletter.theindianotes.com/p/how-to-pick-the-right-insights-to",
+      "word_count": 863,
+      "hearts": 11,
+      "cluster_id": 11,
+      "cluster_label": "Gig / Startups / Research"
+    },
+    {
+      "id": 35,
+      "title": "🕵️‍♀️ UX audit: How is Dealshare different from Amazon.",
+      "date": "2023-03-28",
+      "url": "https://newsletter.theindianotes.com/p/ux-audit-how-does-dealshare-different",
+      "word_count": 265,
+      "hearts": 11,
+      "cluster_id": 4,
+      "cluster_label": "Farmers / Choices / Store"
+    },
+    {
+      "id": 36,
+      "title": "#13 | Girish - Migrating to a new city",
+      "date": "2023-04-04",
+      "url": "https://newsletter.theindianotes.com/p/13-girish-migrating-to-a-new-city",
+      "word_count": 2434,
+      "hearts": 3,
+      "cluster_id": 7,
+      "cluster_label": "Food / Series / Cooking"
+    },
+    {
+      "id": 37,
+      "title": "The Psychology of free delivery",
+      "date": "2023-04-11",
+      "url": "https://newsletter.theindianotes.com/p/the-psychology-of-free-delivery",
+      "word_count": 1387,
+      "hearts": 22,
+      "cluster_id": 6,
+      "cluster_label": "Lucky / Delivery / Shipping"
+    },
+    {
+      "id": 38,
+      "title": "Sri Mandir UX Audit",
+      "date": "2023-05-16",
+      "url": "https://newsletter.theindianotes.com/p/sri-mandir-ux-audit",
+      "word_count": 1966,
+      "hearts": 66,
+      "cluster_id": 5,
+      "cluster_label": "Astrology / Astrotalk / God"
+    },
+    {
+      "id": 39,
+      "title": "Why are Indians obsessed with gold?",
+      "date": "2023-05-23",
+      "url": "https://newsletter.theindianotes.com/p/why-are-indians-obsessed-with-gold",
+      "word_count": 1729,
+      "hearts": 20,
+      "cluster_id": 1,
+      "cluster_label": "Insurance / Dowry / Money"
+    },
+    {
+      "id": 40,
+      "title": "#1 | Anurag - From a contractor to a delivery executive",
+      "date": "2023-05-30",
+      "url": "https://newsletter.theindianotes.com/p/anurag-gig-economy",
+      "word_count": 2579,
+      "hearts": 22,
+      "cluster_id": 11,
+      "cluster_label": "Gig / Startups / Research"
+    },
+    {
+      "id": 41,
+      "title": "Insta Millionaire - The million dollar series",
+      "date": "2023-06-06",
+      "url": "https://newsletter.theindianotes.com/p/insta-millionaire",
+      "word_count": 1605,
+      "hearts": 14,
+      "cluster_id": 6,
+      "cluster_label": "Lucky / Delivery / Shipping"
+    },
+    {
+      "id": 42,
+      "title": "How did Flipkart convince Indians to buy online?",
+      "date": "2023-06-20",
+      "url": "https://newsletter.theindianotes.com/p/how-did-flipkart-convince-indians",
+      "word_count": 2857,
+      "hearts": 41,
+      "cluster_id": 0,
+      "cluster_label": "Seekho / Namma / Namma Yatri"
+    },
+    {
+      "id": 43,
+      "title": "#2 | Yugank - Living life by the grace of God.",
+      "date": "2023-06-27",
+      "url": "https://newsletter.theindianotes.com/p/gig-economy-stories-2",
+      "word_count": 2593,
+      "hearts": 7,
+      "cluster_id": 6,
+      "cluster_label": "Lucky / Delivery / Shipping"
+    },
+    {
+      "id": 44,
+      "title": "Bharat Agri - UX Audit",
+      "date": "2023-07-11",
+      "url": "https://newsletter.theindianotes.com/p/bharat-agri-ux-audit",
+      "word_count": 964,
+      "hearts": 14,
+      "cluster_id": 4,
+      "cluster_label": "Farmers / Choices / Store"
+    },
+    {
+      "id": 45,
+      "title": "God is a necessary evil",
+      "date": "2023-07-18",
+      "url": "https://newsletter.theindianotes.com/p/god-is-a-necessary-evil",
+      "word_count": 1262,
+      "hearts": 20,
+      "cluster_id": 5,
+      "cluster_label": "Astrology / Astrotalk / God"
+    },
+    {
+      "id": 46,
+      "title": "Building an online tuition for rural India",
+      "date": "2023-07-25",
+      "url": "https://newsletter.theindianotes.com/p/building-an-online-tuition-for-rural",
+      "word_count": 3699,
+      "hearts": 21,
+      "cluster_id": 0,
+      "cluster_label": "Seekho / Namma / Namma Yatri"
+    },
+    {
+      "id": 47,
+      "title": "#3 | Dhiraj - Jumping signals to deliver food on time",
+      "date": "2023-08-01",
+      "url": "https://newsletter.theindianotes.com/p/3-dhiraj-jumping-signals-to-deliver",
+      "word_count": 2175,
+      "hearts": 9,
+      "cluster_id": 6,
+      "cluster_label": "Lucky / Delivery / Shipping"
+    },
+    {
+      "id": 48,
+      "title": "Anatomy of an Indian Address [50th Edition]",
+      "date": "2023-08-08",
+      "url": "https://newsletter.theindianotes.com/p/anatomy-of-an-indian-address",
+      "word_count": 2142,
+      "hearts": 36,
+      "cluster_id": 3,
+      "cluster_label": "Cultures / Pet / Saranya"
+    },
+    {
+      "id": 49,
+      "title": "Launching gig economy report and 1990 Research Labs",
+      "date": "2023-08-22",
+      "url": "https://newsletter.theindianotes.com/p/launching-gig-economy-report-and",
+      "word_count": 294,
+      "hearts": 9,
+      "cluster_id": 11,
+      "cluster_label": "Gig / Startups / Research"
+    },
+    {
+      "id": 50,
+      "title": "Why do men rent clothes for special occasions?",
+      "date": "2023-10-17",
+      "url": "https://newsletter.theindianotes.com/p/why-do-men-rent-clothes-for-special",
+      "word_count": 3435,
+      "hearts": 19,
+      "cluster_id": 9,
+      "cluster_label": "Shop / Commerce / Businesses"
+    },
+    {
+      "id": 51,
+      "title": "Astrotalk - UX Audit",
+      "date": "2023-10-24",
+      "url": "https://newsletter.theindianotes.com/p/astrotalk-ux-audit",
+      "word_count": 1046,
+      "hearts": 18,
+      "cluster_id": 5,
+      "cluster_label": "Astrology / Astrotalk / God"
+    },
+    {
+      "id": 52,
+      "title": "Building trust in digital payments",
+      "date": "2023-10-31",
+      "url": "https://newsletter.theindianotes.com/p/building-trust-in-digital-payments",
+      "word_count": 849,
+      "hearts": 26,
+      "cluster_id": 8,
+      "cluster_label": "Upi / Whatsapp / Phonepe"
+    },
+    {
+      "id": 53,
+      "title": "India's focus on Dark Patterns",
+      "date": "2023-11-14",
+      "url": "https://newsletter.theindianotes.com/p/indias-focus-on-dark-patterns",
+      "word_count": 1898,
+      "hearts": 25,
+      "cluster_id": 8,
+      "cluster_label": "Upi / Whatsapp / Phonepe"
+    },
+    {
+      "id": 54,
+      "title": "Story of Namma Yatri - Part 1",
+      "date": "2023-11-29",
+      "url": "https://newsletter.theindianotes.com/p/story-of-namma-yatri-part-1",
+      "word_count": 1716,
+      "hearts": 34,
+      "cluster_id": 0,
+      "cluster_label": "Seekho / Namma / Namma Yatri"
+    },
+    {
+      "id": 55,
+      "title": "Story of Namma Yatri - Part 2",
+      "date": "2023-12-05",
+      "url": "https://newsletter.theindianotes.com/p/story-of-namma-yatri-part-2",
+      "word_count": 1327,
+      "hearts": 23,
+      "cluster_id": 0,
+      "cluster_label": "Seekho / Namma / Namma Yatri"
+    },
+    {
+      "id": 56,
+      "title": "Are loans from family truly interest free?",
+      "date": "2023-12-12",
+      "url": "https://newsletter.theindianotes.com/p/are-loans-from-family-truly-interest",
+      "word_count": 498,
+      "hearts": 7,
+      "cluster_id": 1,
+      "cluster_label": "Insurance / Dowry / Money"
+    },
+    {
+      "id": 57,
+      "title": "Design of ONDC vs Marketplaces",
+      "date": "2024-01-02",
+      "url": "https://newsletter.theindianotes.com/p/design-of-ondc-vs-marketplaces",
+      "word_count": 1394,
+      "hearts": 32,
+      "cluster_id": 9,
+      "cluster_label": "Shop / Commerce / Businesses"
+    },
+    {
+      "id": 58,
+      "title": "Are pets a solution to urban loneliness? 🐶",
+      "date": "2024-02-06",
+      "url": "https://newsletter.theindianotes.com/p/are-pets-a-solution-to-urban-loneliness",
+      "word_count": 1201,
+      "hearts": 25,
+      "cluster_id": 3,
+      "cluster_label": "Cultures / Pet / Saranya"
+    },
+    {
+      "id": 59,
+      "title": "English vs regional languages in Indian apps 📲",
+      "date": "2024-02-20",
+      "url": "https://newsletter.theindianotes.com/p/english-vs-regional-languages-in",
+      "word_count": 1520,
+      "hearts": 42,
+      "cluster_id": 10,
+      "cluster_label": "Chinese / English / Authentic"
+    },
+    {
+      "id": 60,
+      "title": "Insights around building Bharat Matrimony and Caratlane.",
+      "date": "2024-02-27",
+      "url": "https://newsletter.theindianotes.com/p/insights-around-building-bharat-matrimony",
+      "word_count": 3410,
+      "hearts": 18,
+      "cluster_id": 2,
+      "cluster_label": "Ai / Whatsapp / Product"
+    },
+    {
+      "id": 61,
+      "title": "How do Indian youth choose their careers?",
+      "date": "2024-03-05",
+      "url": "https://newsletter.theindianotes.com/p/how-do-indian-youth-choose-their",
+      "word_count": 1503,
+      "hearts": 44,
+      "cluster_id": 2,
+      "cluster_label": "Ai / Whatsapp / Product"
+    },
+    {
+      "id": 62,
+      "title": "What does it take for Indians to adopt a new app store?",
+      "date": "2024-03-14",
+      "url": "https://newsletter.theindianotes.com/p/what-does-it-take-for-indians-to",
+      "word_count": 982,
+      "hearts": 27,
+      "cluster_id": 4,
+      "cluster_label": "Farmers / Choices / Store"
+    },
+    {
+      "id": 63,
+      "title": "How can GenAI help Indian SMEs?",
+      "date": "2024-05-01",
+      "url": "https://newsletter.theindianotes.com/p/how-can-genai-help-indian-smes",
+      "word_count": 1415,
+      "hearts": 23,
+      "cluster_id": 9,
+      "cluster_label": "Shop / Commerce / Businesses"
+    },
+    {
+      "id": 64,
+      "title": "#2 | Why is a good location important for a great business?",
+      "date": "2024-05-22",
+      "url": "https://newsletter.theindianotes.com/p/2-why-is-a-good-location-important",
+      "word_count": 1123,
+      "hearts": 11,
+      "cluster_id": 9,
+      "cluster_label": "Shop / Commerce / Businesses"
+    },
+    {
+      "id": 65,
+      "title": "#3 | Customer is King: How do small businesses perceive customer relationships?",
+      "date": "2024-05-29",
+      "url": "https://newsletter.theindianotes.com/p/3-customer-is-king-how-do-small-businesses",
+      "word_count": 2493,
+      "hearts": 14,
+      "cluster_id": 9,
+      "cluster_label": "Shop / Commerce / Businesses"
+    },
+    {
+      "id": 66,
+      "title": "Building a Kirana social network for India",
+      "date": "2024-07-23",
+      "url": "https://newsletter.theindianotes.com/p/building-a-kirana-social-network",
+      "word_count": 2853,
+      "hearts": 41,
+      "cluster_id": 3,
+      "cluster_label": "Cultures / Pet / Saranya"
+    },
+    {
+      "id": 67,
+      "title": "QC: Implications of life in the fast lane",
+      "date": "2024-11-02",
+      "url": "https://newsletter.theindianotes.com/p/qc-implications-of-life-in-the-fast",
+      "word_count": 1135,
+      "hearts": 81,
+      "cluster_id": 9,
+      "cluster_label": "Shop / Commerce / Businesses"
+    },
+    {
+      "id": 68,
+      "title": "Indians play (WhatsApp) status games!",
+      "date": "2025-02-16",
+      "url": "https://newsletter.theindianotes.com/p/indians-play-whatsapp-status-games",
+      "word_count": 904,
+      "hearts": 115,
+      "cluster_id": 3,
+      "cluster_label": "Cultures / Pet / Saranya"
+    },
+    {
+      "id": 69,
+      "title": "Indian MSMEs might start buying softwares now!",
+      "date": "2025-02-25",
+      "url": "https://newsletter.theindianotes.com/p/indian-msmes-might-start-buying-softwares",
+      "word_count": 793,
+      "hearts": 35,
+      "cluster_id": 2,
+      "cluster_label": "Ai / Whatsapp / Product"
+    },
+    {
+      "id": 70,
+      "title": "India will create AI middle managers",
+      "date": "2025-03-04",
+      "url": "https://newsletter.theindianotes.com/p/india-will-create-ai-middle-managers",
+      "word_count": 1206,
+      "hearts": 45,
+      "cluster_id": 2,
+      "cluster_label": "Ai / Whatsapp / Product"
+    },
+    {
+      "id": 71,
+      "title": "Indians will deploy AI but not to reduce cost.",
+      "date": "2025-03-16",
+      "url": "https://newsletter.theindianotes.com/p/indians-will-deploy-ai-but-not-to",
+      "word_count": 826,
+      "hearts": 35,
+      "cluster_id": 2,
+      "cluster_label": "Ai / Whatsapp / Product"
+    },
+    {
+      "id": 72,
+      "title": "India badly needs its own ElevenLabs, and it's a billion-dollar opportunity",
+      "date": "2025-07-29",
+      "url": "https://newsletter.theindianotes.com/p/india-badly-needs-its-own-elevenlabs",
+      "word_count": 1329,
+      "hearts": 71,
+      "cluster_id": 3,
+      "cluster_label": "Cultures / Pet / Saranya"
+    },
+    {
+      "id": 73,
+      "title": "The untold story of Where is My Train's 100M users",
+      "date": "2025-08-12",
+      "url": "https://newsletter.theindianotes.com/p/the-untold-story-of-where-is-my-trains",
+      "word_count": 3252,
+      "hearts": 142,
+      "cluster_id": 0,
+      "cluster_label": "Seekho / Namma / Namma Yatri"
+    },
+    {
+      "id": 74,
+      "title": "Astrology is a drug!",
+      "date": "2025-09-09",
+      "url": "https://newsletter.theindianotes.com/p/astrology-is-a-drug",
+      "word_count": 829,
+      "hearts": 80,
+      "cluster_id": 5,
+      "cluster_label": "Astrology / Astrotalk / God"
+    },
+    {
+      "id": 75,
+      "title": "Seekho is a crazy subscription business.",
+      "date": "2025-09-30",
+      "url": "https://newsletter.theindianotes.com/p/seekho-is-a-crazy-subscription-business",
+      "word_count": 2402,
+      "hearts": 157,
+      "cluster_id": 0,
+      "cluster_label": "Seekho / Namma / Namma Yatri"
+    },
+    {
+      "id": 76,
+      "title": "#1 | Kathir - The customer decides before walking in",
+      "date": "2025-10-07",
+      "url": "https://newsletter.theindianotes.com/p/1-kathir-from-6-footwear-stores-to",
+      "word_count": 1694,
+      "hearts": 38,
+      "cluster_id": 9,
+      "cluster_label": "Shop / Commerce / Businesses"
+    },
+    {
+      "id": 77,
+      "title": "WhatsApp owns India!",
+      "date": "2025-10-29",
+      "url": "https://newsletter.theindianotes.com/p/whatsapp-owns-india",
+      "word_count": 2920,
+      "hearts": 235,
+      "cluster_id": 2,
+      "cluster_label": "Ai / Whatsapp / Product"
+    },
+    {
+      "id": 78,
+      "title": "Product Insights from Social Games, Cricket, and Payments",
+      "date": "2025-11-04",
+      "url": "https://newsletter.theindianotes.com/p/product-insights-from-social-games",
+      "word_count": 7167,
+      "hearts": 28,
+      "cluster_id": 0,
+      "cluster_label": "Seekho / Namma / Namma Yatri"
+    },
+    {
+      "id": 79,
+      "title": "The China Playbook Indian Founders Haven't Read",
+      "date": "2025-12-10",
+      "url": "https://newsletter.theindianotes.com/p/the-china-playbook-indian-founders",
+      "word_count": 5425,
+      "hearts": 79,
+      "cluster_id": 10,
+      "cluster_label": "Chinese / English / Authentic"
+    },
+    {
+      "id": 80,
+      "title": "Is AI India's New Third Place?",
+      "date": "2025-12-16",
+      "url": "https://newsletter.theindianotes.com/p/is-ai-indias-new-third-place",
+      "word_count": 2608,
+      "hearts": 43,
+      "cluster_id": 2,
+      "cluster_label": "Ai / Whatsapp / Product"
+    },
+    {
+      "id": 81,
+      "title": "What Indian Consumers Want in 2026?",
+      "date": "2025-12-26",
+      "url": "https://newsletter.theindianotes.com/p/what-indian-consumers-want-in-2026",
+      "word_count": 2729,
+      "hearts": 105,
+      "cluster_id": 2,
+      "cluster_label": "Ai / Whatsapp / Product"
+    },
+    {
+      "id": 82,
+      "title": "India's lesser known Goldmines!",
+      "date": "2026-01-20",
+      "url": "https://newsletter.theindianotes.com/p/indias-lesser-known-goldmines",
+      "word_count": 2875,
+      "hearts": 100,
+      "cluster_id": 10,
+      "cluster_label": "Chinese / English / Authentic"
+    },
+    {
+      "id": 83,
+      "title": "Love is in the Chinese air!",
+      "date": "2026-02-10",
+      "url": "https://newsletter.theindianotes.com/p/love-is-in-the-chinese-air",
+      "word_count": 2556,
+      "hearts": 30,
+      "cluster_id": 10,
+      "cluster_label": "Chinese / English / Authentic"
+    }
+  ],
+  "edges": [
+    {
+      "source": 0,
+      "target": 1,
+      "similarity": 0.489
+    },
+    {
+      "source": 0,
+      "target": 6,
+      "similarity": 0.462
+    },
+    {
+      "source": 0,
+      "target": 14,
+      "similarity": 0.445
+    },
+    {
+      "source": 0,
+      "target": 18,
+      "similarity": 0.43
+    },
+    {
+      "source": 0,
+      "target": 30,
+      "similarity": 0.475
+    },
+    {
+      "source": 0,
+      "target": 35,
+      "similarity": 0.426
+    },
+    {
+      "source": 0,
+      "target": 59,
+      "similarity": 0.499
+    },
+    {
+      "source": 0,
+      "target": 63,
+      "similarity": 0.432
+    },
+    {
+      "source": 0,
+      "target": 69,
+      "similarity": 0.467
+    },
+    {
+      "source": 0,
+      "target": 71,
+      "similarity": 0.43
+    },
+    {
+      "source": 0,
+      "target": 72,
+      "similarity": 0.449
+    },
+    {
+      "source": 0,
+      "target": 77,
+      "similarity": 0.499
+    },
+    {
+      "source": 0,
+      "target": 79,
+      "similarity": 0.495
+    },
+    {
+      "source": 0,
+      "target": 80,
+      "similarity": 0.551
+    },
+    {
+      "source": 0,
+      "target": 81,
+      "similarity": 0.461
+    },
+    {
+      "source": 0,
+      "target": 82,
+      "similarity": 0.517
+    },
+    {
+      "source": 1,
+      "target": 11,
+      "similarity": 0.426
+    },
+    {
+      "source": 1,
+      "target": 13,
+      "similarity": 0.43
+    },
+    {
+      "source": 1,
+      "target": 14,
+      "similarity": 0.459
+    },
+    {
+      "source": 1,
+      "target": 15,
+      "similarity": 0.446
+    },
+    {
+      "source": 1,
+      "target": 17,
+      "similarity": 0.438
+    },
+    {
+      "source": 1,
+      "target": 18,
+      "similarity": 0.51
+    },
+    {
+      "source": 1,
+      "target": 19,
+      "similarity": 0.517
+    },
+    {
+      "source": 1,
+      "target": 21,
+      "similarity": 0.492
+    },
+    {
+      "source": 1,
+      "target": 22,
+      "similarity": 0.496
+    },
+    {
+      "source": 1,
+      "target": 30,
+      "similarity": 0.425
+    },
+    {
+      "source": 1,
+      "target": 33,
+      "similarity": 0.458
+    },
+    {
+      "source": 1,
+      "target": 35,
+      "similarity": 0.514
+    },
+    {
+      "source": 1,
+      "target": 36,
+      "similarity": 0.442
+    },
+    {
+      "source": 1,
+      "target": 57,
+      "similarity": 0.477
+    },
+    {
+      "source": 1,
+      "target": 65,
+      "similarity": 0.443
+    },
+    {
+      "source": 1,
+      "target": 66,
+      "similarity": 0.576
+    },
+    {
+      "source": 1,
+      "target": 68,
+      "similarity": 0.475
+    },
+    {
+      "source": 1,
+      "target": 69,
+      "similarity": 0.443
+    },
+    {
+      "source": 1,
+      "target": 72,
+      "similarity": 0.514
+    },
+    {
+      "source": 1,
+      "target": 77,
+      "similarity": 0.554
+    },
+    {
+      "source": 1,
+      "target": 78,
+      "similarity": 0.462
+    },
+    {
+      "source": 1,
+      "target": 81,
+      "similarity": 0.512
+    },
+    {
+      "source": 2,
+      "target": 4,
+      "similarity": 0.442
+    },
+    {
+      "source": 2,
+      "target": 28,
+      "similarity": 0.447
+    },
+    {
+      "source": 2,
+      "target": 31,
+      "similarity": 0.434
+    },
+    {
+      "source": 2,
+      "target": 52,
+      "similarity": 0.498
+    },
+    {
+      "source": 2,
+      "target": 56,
+      "similarity": 0.486
+    },
+    {
+      "source": 2,
+      "target": 72,
+      "similarity": 0.449
+    },
+    {
+      "source": 3,
+      "target": 4,
+      "similarity": 0.522
+    },
+    {
+      "source": 3,
+      "target": 9,
+      "similarity": 0.46
+    },
+    {
+      "source": 3,
+      "target": 39,
+      "similarity": 0.431
+    },
+    {
+      "source": 3,
+      "target": 56,
+      "similarity": 0.505
+    },
+    {
+      "source": 4,
+      "target": 20,
+      "similarity": 0.504
+    },
+    {
+      "source": 4,
+      "target": 56,
+      "similarity": 0.683
+    },
+    {
+      "source": 5,
+      "target": 7,
+      "similarity": 0.486
+    },
+    {
+      "source": 5,
+      "target": 9,
+      "similarity": 0.432
+    },
+    {
+      "source": 5,
+      "target": 39,
+      "similarity": 0.452
+    },
+    {
+      "source": 5,
+      "target": 41,
+      "similarity": 0.44
+    },
+    {
+      "source": 5,
+      "target": 81,
+      "similarity": 0.448
+    },
+    {
+      "source": 6,
+      "target": 30,
+      "similarity": 0.438
+    },
+    {
+      "source": 6,
+      "target": 49,
+      "similarity": 0.432
+    },
+    {
+      "source": 6,
+      "target": 61,
+      "similarity": 0.51
+    },
+    {
+      "source": 6,
+      "target": 69,
+      "similarity": 0.483
+    },
+    {
+      "source": 6,
+      "target": 70,
+      "similarity": 0.429
+    },
+    {
+      "source": 6,
+      "target": 72,
+      "similarity": 0.438
+    },
+    {
+      "source": 6,
+      "target": 77,
+      "similarity": 0.432
+    },
+    {
+      "source": 6,
+      "target": 80,
+      "similarity": 0.465
+    },
+    {
+      "source": 6,
+      "target": 81,
+      "similarity": 0.507
+    },
+    {
+      "source": 6,
+      "target": 82,
+      "similarity": 0.483
+    },
+    {
+      "source": 7,
+      "target": 31,
+      "similarity": 0.486
+    },
+    {
+      "source": 7,
+      "target": 39,
+      "similarity": 0.453
+    },
+    {
+      "source": 8,
+      "target": 46,
+      "similarity": 0.443
+    },
+    {
+      "source": 8,
+      "target": 66,
+      "similarity": 0.493
+    },
+    {
+      "source": 8,
+      "target": 77,
+      "similarity": 0.42
+    },
+    {
+      "source": 9,
+      "target": 56,
+      "similarity": 0.423
+    },
+    {
+      "source": 10,
+      "target": 32,
+      "similarity": 0.527
+    },
+    {
+      "source": 10,
+      "target": 52,
+      "similarity": 0.641
+    },
+    {
+      "source": 10,
+      "target": 53,
+      "similarity": 0.562
+    },
+    {
+      "source": 10,
+      "target": 77,
+      "similarity": 0.572
+    },
+    {
+      "source": 11,
+      "target": 13,
+      "similarity": 0.711
+    },
+    {
+      "source": 11,
+      "target": 15,
+      "similarity": 0.711
+    },
+    {
+      "source": 11,
+      "target": 17,
+      "similarity": 0.627
+    },
+    {
+      "source": 11,
+      "target": 19,
+      "similarity": 0.498
+    },
+    {
+      "source": 11,
+      "target": 21,
+      "similarity": 0.696
+    },
+    {
+      "source": 11,
+      "target": 22,
+      "similarity": 0.658
+    },
+    {
+      "source": 11,
+      "target": 23,
+      "similarity": 0.605
+    },
+    {
+      "source": 11,
+      "target": 26,
+      "similarity": 0.718
+    },
+    {
+      "source": 11,
+      "target": 27,
+      "similarity": 0.663
+    },
+    {
+      "source": 11,
+      "target": 29,
+      "similarity": 0.687
+    },
+    {
+      "source": 11,
+      "target": 33,
+      "similarity": 0.57
+    },
+    {
+      "source": 11,
+      "target": 36,
+      "similarity": 0.711
+    },
+    {
+      "source": 11,
+      "target": 47,
+      "similarity": 0.426
+    },
+    {
+      "source": 12,
+      "target": 14,
+      "similarity": 0.439
+    },
+    {
+      "source": 12,
+      "target": 30,
+      "similarity": 0.479
+    },
+    {
+      "source": 12,
+      "target": 32,
+      "similarity": 0.497
+    },
+    {
+      "source": 12,
+      "target": 35,
+      "similarity": 0.466
+    },
+    {
+      "source": 12,
+      "target": 42,
+      "similarity": 0.487
+    },
+    {
+      "source": 12,
+      "target": 43,
+      "similarity": 0.429
+    },
+    {
+      "source": 12,
+      "target": 46,
+      "similarity": 0.437
+    },
+    {
+      "source": 12,
+      "target": 52,
+      "similarity": 0.483
+    },
+    {
+      "source": 12,
+      "target": 53,
+      "similarity": 0.421
+    },
+    {
+      "source": 12,
+      "target": 69,
+      "similarity": 0.438
+    },
+    {
+      "source": 12,
+      "target": 75,
+      "similarity": 0.477
+    },
+    {
+      "source": 12,
+      "target": 77,
+      "similarity": 0.432
+    },
+    {
+      "source": 12,
+      "target": 78,
+      "similarity": 0.515
+    },
+    {
+      "source": 13,
+      "target": 15,
+      "similarity": 0.736
+    },
+    {
+      "source": 13,
+      "target": 17,
+      "similarity": 0.686
+    },
+    {
+      "source": 13,
+      "target": 18,
+      "similarity": 0.459
+    },
+    {
+      "source": 13,
+      "target": 19,
+      "similarity": 0.582
+    },
+    {
+      "source": 13,
+      "target": 21,
+      "similarity": 0.723
+    },
+    {
+      "source": 13,
+      "target": 22,
+      "similarity": 0.727
+    },
+    {
+      "source": 13,
+      "target": 23,
+      "similarity": 0.64
+    },
+    {
+      "source": 13,
+      "target": 26,
+      "similarity": 0.736
+    },
+    {
+      "source": 13,
+      "target": 27,
+      "similarity": 0.702
+    },
+    {
+      "source": 13,
+      "target": 29,
+      "similarity": 0.667
+    },
+    {
+      "source": 13,
+      "target": 33,
+      "similarity": 0.539
+    },
+    {
+      "source": 13,
+      "target": 36,
+      "similarity": 0.764
+    },
+    {
+      "source": 13,
+      "target": 44,
+      "similarity": 0.447
+    },
+    {
+      "source": 13,
+      "target": 57,
+      "similarity": 0.425
+    },
+    {
+      "source": 13,
+      "target": 58,
+      "similarity": 0.424
+    },
+    {
+      "source": 13,
+      "target": 63,
+      "similarity": 0.429
+    },
+    {
+      "source": 13,
+      "target": 65,
+      "similarity": 0.431
+    },
+    {
+      "source": 13,
+      "target": 66,
+      "similarity": 0.471
+    },
+    {
+      "source": 13,
+      "target": 68,
+      "similarity": 0.47
+    },
+    {
+      "source": 13,
+      "target": 69,
+      "similarity": 0.447
+    },
+    {
+      "source": 13,
+      "target": 79,
+      "similarity": 0.438
+    },
+    {
+      "source": 13,
+      "target": 81,
+      "similarity": 0.428
+    },
+    {
+      "source": 13,
+      "target": 82,
+      "similarity": 0.477
+    },
+    {
+      "source": 14,
+      "target": 30,
+      "similarity": 0.491
+    },
+    {
+      "source": 14,
+      "target": 35,
+      "similarity": 0.596
+    },
+    {
+      "source": 14,
+      "target": 42,
+      "similarity": 0.438
+    },
+    {
+      "source": 14,
+      "target": 62,
+      "similarity": 0.45
+    },
+    {
+      "source": 14,
+      "target": 65,
+      "similarity": 0.431
+    },
+    {
+      "source": 14,
+      "target": 69,
+      "similarity": 0.449
+    },
+    {
+      "source": 15,
+      "target": 17,
+      "similarity": 0.61
+    },
+    {
+      "source": 15,
+      "target": 19,
+      "similarity": 0.559
+    },
+    {
+      "source": 15,
+      "target": 21,
+      "similarity": 0.728
+    },
+    {
+      "source": 15,
+      "target": 22,
+      "similarity": 0.717
+    },
+    {
+      "source": 15,
+      "target": 23,
+      "similarity": 0.68
+    },
+    {
+      "source": 15,
+      "target": 26,
+      "similarity": 0.743
+    },
+    {
+      "source": 15,
+      "target": 27,
+      "similarity": 0.733
+    },
+    {
+      "source": 15,
+      "target": 29,
+      "similarity": 0.712
+    },
+    {
+      "source": 15,
+      "target": 33,
+      "similarity": 0.624
+    },
+    {
+      "source": 15,
+      "target": 36,
+      "similarity": 0.751
+    },
+    {
+      "source": 16,
+      "target": 29,
+      "similarity": 0.421
+    },
+    {
+      "source": 16,
+      "target": 35,
+      "similarity": 0.436
+    },
+    {
+      "source": 16,
+      "target": 65,
+      "similarity": 0.484
+    },
+    {
+      "source": 17,
+      "target": 19,
+      "similarity": 0.517
+    },
+    {
+      "source": 17,
+      "target": 21,
+      "similarity": 0.64
+    },
+    {
+      "source": 17,
+      "target": 22,
+      "similarity": 0.683
+    },
+    {
+      "source": 17,
+      "target": 23,
+      "similarity": 0.544
+    },
+    {
+      "source": 17,
+      "target": 26,
+      "similarity": 0.567
+    },
+    {
+      "source": 17,
+      "target": 27,
+      "similarity": 0.669
+    },
+    {
+      "source": 17,
+      "target": 29,
+      "similarity": 0.557
+    },
+    {
+      "source": 17,
+      "target": 33,
+      "similarity": 0.464
+    },
+    {
+      "source": 17,
+      "target": 36,
+      "similarity": 0.684
+    },
+    {
+      "source": 17,
+      "target": 49,
+      "similarity": 0.481
+    },
+    {
+      "source": 18,
+      "target": 19,
+      "similarity": 0.542
+    },
+    {
+      "source": 18,
+      "target": 21,
+      "similarity": 0.425
+    },
+    {
+      "source": 18,
+      "target": 35,
+      "similarity": 0.477
+    },
+    {
+      "source": 18,
+      "target": 36,
+      "similarity": 0.459
+    },
+    {
+      "source": 18,
+      "target": 44,
+      "similarity": 0.427
+    },
+    {
+      "source": 18,
+      "target": 57,
+      "similarity": 0.471
+    },
+    {
+      "source": 18,
+      "target": 59,
+      "similarity": 0.48
+    },
+    {
+      "source": 18,
+      "target": 65,
+      "similarity": 0.447
+    },
+    {
+      "source": 18,
+      "target": 79,
+      "similarity": 0.465
+    },
+    {
+      "source": 18,
+      "target": 81,
+      "similarity": 0.479
+    },
+    {
+      "source": 18,
+      "target": 82,
+      "similarity": 0.49
+    },
+    {
+      "source": 19,
+      "target": 21,
+      "similarity": 0.569
+    },
+    {
+      "source": 19,
+      "target": 22,
+      "similarity": 0.527
+    },
+    {
+      "source": 19,
+      "target": 23,
+      "similarity": 0.553
+    },
+    {
+      "source": 19,
+      "target": 26,
+      "similarity": 0.464
+    },
+    {
+      "source": 19,
+      "target": 27,
+      "similarity": 0.576
+    },
+    {
+      "source": 19,
+      "target": 29,
+      "similarity": 0.513
+    },
+    {
+      "source": 19,
+      "target": 33,
+      "similarity": 0.471
+    },
+    {
+      "source": 19,
+      "target": 35,
+      "similarity": 0.567
+    },
+    {
+      "source": 19,
+      "target": 36,
+      "similarity": 0.608
+    },
+    {
+      "source": 19,
+      "target": 40,
+      "similarity": 0.454
+    },
+    {
+      "source": 19,
+      "target": 44,
+      "similarity": 0.457
+    },
+    {
+      "source": 19,
+      "target": 57,
+      "similarity": 0.617
+    },
+    {
+      "source": 19,
+      "target": 63,
+      "similarity": 0.529
+    },
+    {
+      "source": 19,
+      "target": 64,
+      "similarity": 0.518
+    },
+    {
+      "source": 19,
+      "target": 65,
+      "similarity": 0.593
+    },
+    {
+      "source": 19,
+      "target": 66,
+      "similarity": 0.538
+    },
+    {
+      "source": 19,
+      "target": 67,
+      "similarity": 0.536
+    },
+    {
+      "source": 19,
+      "target": 69,
+      "similarity": 0.445
+    },
+    {
+      "source": 19,
+      "target": 76,
+      "similarity": 0.523
+    },
+    {
+      "source": 19,
+      "target": 77,
+      "similarity": 0.435
+    },
+    {
+      "source": 20,
+      "target": 30,
+      "similarity": 0.503
+    },
+    {
+      "source": 20,
+      "target": 32,
+      "similarity": 0.597
+    },
+    {
+      "source": 20,
+      "target": 35,
+      "similarity": 0.487
+    },
+    {
+      "source": 20,
+      "target": 53,
+      "similarity": 0.532
+    },
+    {
+      "source": 20,
+      "target": 55,
+      "similarity": 0.45
+    },
+    {
+      "source": 20,
+      "target": 56,
+      "similarity": 0.479
+    },
+    {
+      "source": 20,
+      "target": 62,
+      "similarity": 0.452
+    },
+    {
+      "source": 20,
+      "target": 63,
+      "similarity": 0.441
+    },
+    {
+      "source": 20,
+      "target": 65,
+      "similarity": 0.455
+    },
+    {
+      "source": 20,
+      "target": 66,
+      "similarity": 0.429
+    },
+    {
+      "source": 20,
+      "target": 67,
+      "similarity": 0.434
+    },
+    {
+      "source": 20,
+      "target": 77,
+      "similarity": 0.427
+    },
+    {
+      "source": 20,
+      "target": 78,
+      "similarity": 0.426
+    },
+    {
+      "source": 21,
+      "target": 22,
+      "similarity": 0.653
+    },
+    {
+      "source": 21,
+      "target": 23,
+      "similarity": 0.697
+    },
+    {
+      "source": 21,
+      "target": 26,
+      "similarity": 0.679
+    },
+    {
+      "source": 21,
+      "target": 27,
+      "similarity": 0.726
+    },
+    {
+      "source": 21,
+      "target": 29,
+      "similarity": 0.751
+    },
+    {
+      "source": 21,
+      "target": 33,
+      "similarity": 0.672
+    },
+    {
+      "source": 21,
+      "target": 36,
+      "similarity": 0.733
+    },
+    {
+      "source": 22,
+      "target": 23,
+      "similarity": 0.598
+    },
+    {
+      "source": 22,
+      "target": 26,
+      "similarity": 0.659
+    },
+    {
+      "source": 22,
+      "target": 27,
+      "similarity": 0.707
+    },
+    {
+      "source": 22,
+      "target": 29,
+      "similarity": 0.635
+    },
+    {
+      "source": 22,
+      "target": 33,
+      "similarity": 0.561
+    },
+    {
+      "source": 22,
+      "target": 35,
+      "similarity": 0.435
+    },
+    {
+      "source": 22,
+      "target": 36,
+      "similarity": 0.705
+    },
+    {
+      "source": 22,
+      "target": 44,
+      "similarity": 0.427
+    },
+    {
+      "source": 22,
+      "target": 66,
+      "similarity": 0.546
+    },
+    {
+      "source": 22,
+      "target": 68,
+      "similarity": 0.526
+    },
+    {
+      "source": 22,
+      "target": 79,
+      "similarity": 0.423
+    },
+    {
+      "source": 22,
+      "target": 82,
+      "similarity": 0.441
+    },
+    {
+      "source": 23,
+      "target": 26,
+      "similarity": 0.607
+    },
+    {
+      "source": 23,
+      "target": 27,
+      "similarity": 0.712
+    },
+    {
+      "source": 23,
+      "target": 29,
+      "similarity": 0.701
+    },
+    {
+      "source": 23,
+      "target": 33,
+      "similarity": 0.604
+    },
+    {
+      "source": 23,
+      "target": 36,
+      "similarity": 0.725
+    },
+    {
+      "source": 24,
+      "target": 53,
+      "similarity": 0.455
+    },
+    {
+      "source": 25,
+      "target": 35,
+      "similarity": 0.441
+    },
+    {
+      "source": 25,
+      "target": 44,
+      "similarity": 0.508
+    },
+    {
+      "source": 26,
+      "target": 27,
+      "similarity": 0.651
+    },
+    {
+      "source": 26,
+      "target": 29,
+      "similarity": 0.673
+    },
+    {
+      "source": 26,
+      "target": 33,
+      "similarity": 0.549
+    },
+    {
+      "source": 26,
+      "target": 36,
+      "similarity": 0.716
+    },
+    {
+      "source": 26,
+      "target": 68,
+      "similarity": 0.433
+    },
+    {
+      "source": 27,
+      "target": 29,
+      "similarity": 0.694
+    },
+    {
+      "source": 27,
+      "target": 33,
+      "similarity": 0.683
+    },
+    {
+      "source": 27,
+      "target": 36,
+      "similarity": 0.724
+    },
+    {
+      "source": 28,
+      "target": 35,
+      "similarity": 0.439
+    },
+    {
+      "source": 28,
+      "target": 42,
+      "similarity": 0.439
+    },
+    {
+      "source": 28,
+      "target": 72,
+      "similarity": 0.43
+    },
+    {
+      "source": 28,
+      "target": 78,
+      "similarity": 0.484
+    },
+    {
+      "source": 29,
+      "target": 33,
+      "similarity": 0.548
+    },
+    {
+      "source": 29,
+      "target": 36,
+      "similarity": 0.74
+    },
+    {
+      "source": 30,
+      "target": 32,
+      "similarity": 0.651
+    },
+    {
+      "source": 30,
+      "target": 35,
+      "similarity": 0.694
+    },
+    {
+      "source": 30,
+      "target": 46,
+      "similarity": 0.433
+    },
+    {
+      "source": 30,
+      "target": 48,
+      "similarity": 0.466
+    },
+    {
+      "source": 30,
+      "target": 49,
+      "similarity": 0.497
+    },
+    {
+      "source": 30,
+      "target": 53,
+      "similarity": 0.441
+    },
+    {
+      "source": 30,
+      "target": 54,
+      "similarity": 0.451
+    },
+    {
+      "source": 30,
+      "target": 55,
+      "similarity": 0.428
+    },
+    {
+      "source": 30,
+      "target": 59,
+      "similarity": 0.535
+    },
+    {
+      "source": 30,
+      "target": 62,
+      "similarity": 0.51
+    },
+    {
+      "source": 30,
+      "target": 63,
+      "similarity": 0.47
+    },
+    {
+      "source": 30,
+      "target": 66,
+      "similarity": 0.434
+    },
+    {
+      "source": 30,
+      "target": 69,
+      "similarity": 0.453
+    },
+    {
+      "source": 30,
+      "target": 70,
+      "similarity": 0.434
+    },
+    {
+      "source": 30,
+      "target": 75,
+      "similarity": 0.433
+    },
+    {
+      "source": 30,
+      "target": 77,
+      "similarity": 0.505
+    },
+    {
+      "source": 30,
+      "target": 78,
+      "similarity": 0.458
+    },
+    {
+      "source": 30,
+      "target": 79,
+      "similarity": 0.486
+    },
+    {
+      "source": 30,
+      "target": 82,
+      "similarity": 0.473
+    },
+    {
+      "source": 31,
+      "target": 35,
+      "similarity": 0.459
+    },
+    {
+      "source": 31,
+      "target": 65,
+      "similarity": 0.428
+    },
+    {
+      "source": 31,
+      "target": 72,
+      "similarity": 0.456
+    },
+    {
+      "source": 32,
+      "target": 35,
+      "similarity": 0.562
+    },
+    {
+      "source": 32,
+      "target": 49,
+      "similarity": 0.447
+    },
+    {
+      "source": 32,
+      "target": 52,
+      "similarity": 0.533
+    },
+    {
+      "source": 32,
+      "target": 53,
+      "similarity": 0.513
+    },
+    {
+      "source": 32,
+      "target": 62,
+      "similarity": 0.478
+    },
+    {
+      "source": 32,
+      "target": 69,
+      "similarity": 0.429
+    },
+    {
+      "source": 32,
+      "target": 70,
+      "similarity": 0.444
+    },
+    {
+      "source": 32,
+      "target": 77,
+      "similarity": 0.496
+    },
+    {
+      "source": 32,
+      "target": 78,
+      "similarity": 0.492
+    },
+    {
+      "source": 33,
+      "target": 36,
+      "similarity": 0.588
+    },
+    {
+      "source": 34,
+      "target": 49,
+      "similarity": 0.482
+    },
+    {
+      "source": 35,
+      "target": 36,
+      "similarity": 0.438
+    },
+    {
+      "source": 35,
+      "target": 37,
+      "similarity": 0.526
+    },
+    {
+      "source": 35,
+      "target": 42,
+      "similarity": 0.48
+    },
+    {
+      "source": 35,
+      "target": 44,
+      "similarity": 0.459
+    },
+    {
+      "source": 35,
+      "target": 53,
+      "similarity": 0.439
+    },
+    {
+      "source": 35,
+      "target": 57,
+      "similarity": 0.597
+    },
+    {
+      "source": 35,
+      "target": 59,
+      "similarity": 0.511
+    },
+    {
+      "source": 35,
+      "target": 62,
+      "similarity": 0.582
+    },
+    {
+      "source": 35,
+      "target": 63,
+      "similarity": 0.504
+    },
+    {
+      "source": 35,
+      "target": 65,
+      "similarity": 0.533
+    },
+    {
+      "source": 35,
+      "target": 66,
+      "similarity": 0.437
+    },
+    {
+      "source": 35,
+      "target": 67,
+      "similarity": 0.535
+    },
+    {
+      "source": 35,
+      "target": 69,
+      "similarity": 0.489
+    },
+    {
+      "source": 35,
+      "target": 71,
+      "similarity": 0.473
+    },
+    {
+      "source": 35,
+      "target": 75,
+      "similarity": 0.457
+    },
+    {
+      "source": 35,
+      "target": 77,
+      "similarity": 0.52
+    },
+    {
+      "source": 35,
+      "target": 78,
+      "similarity": 0.469
+    },
+    {
+      "source": 35,
+      "target": 81,
+      "similarity": 0.451
+    },
+    {
+      "source": 36,
+      "target": 47,
+      "similarity": 0.448
+    },
+    {
+      "source": 36,
+      "target": 66,
+      "similarity": 0.426
+    },
+    {
+      "source": 36,
+      "target": 69,
+      "similarity": 0.445
+    },
+    {
+      "source": 36,
+      "target": 77,
+      "similarity": 0.427
+    },
+    {
+      "source": 36,
+      "target": 82,
+      "similarity": 0.473
+    },
+    {
+      "source": 37,
+      "target": 42,
+      "similarity": 0.432
+    },
+    {
+      "source": 37,
+      "target": 57,
+      "similarity": 0.479
+    },
+    {
+      "source": 37,
+      "target": 65,
+      "similarity": 0.422
+    },
+    {
+      "source": 37,
+      "target": 67,
+      "similarity": 0.44
+    },
+    {
+      "source": 38,
+      "target": 72,
+      "similarity": 0.452
+    },
+    {
+      "source": 39,
+      "target": 61,
+      "similarity": 0.447
+    },
+    {
+      "source": 40,
+      "target": 47,
+      "similarity": 0.509
+    },
+    {
+      "source": 40,
+      "target": 49,
+      "similarity": 0.53
+    },
+    {
+      "source": 40,
+      "target": 67,
+      "similarity": 0.425
+    },
+    {
+      "source": 41,
+      "target": 43,
+      "similarity": 0.479
+    },
+    {
+      "source": 42,
+      "target": 46,
+      "similarity": 0.463
+    },
+    {
+      "source": 42,
+      "target": 57,
+      "similarity": 0.457
+    },
+    {
+      "source": 42,
+      "target": 63,
+      "similarity": 0.437
+    },
+    {
+      "source": 42,
+      "target": 67,
+      "similarity": 0.426
+    },
+    {
+      "source": 42,
+      "target": 75,
+      "similarity": 0.441
+    },
+    {
+      "source": 42,
+      "target": 78,
+      "similarity": 0.453
+    },
+    {
+      "source": 42,
+      "target": 81,
+      "similarity": 0.423
+    },
+    {
+      "source": 44,
+      "target": 57,
+      "similarity": 0.451
+    },
+    {
+      "source": 44,
+      "target": 60,
+      "similarity": 0.439
+    },
+    {
+      "source": 44,
+      "target": 63,
+      "similarity": 0.506
+    },
+    {
+      "source": 44,
+      "target": 65,
+      "similarity": 0.518
+    },
+    {
+      "source": 44,
+      "target": 66,
+      "similarity": 0.489
+    },
+    {
+      "source": 46,
+      "target": 61,
+      "similarity": 0.44
+    },
+    {
+      "source": 46,
+      "target": 62,
+      "similarity": 0.452
+    },
+    {
+      "source": 46,
+      "target": 75,
+      "similarity": 0.522
+    },
+    {
+      "source": 46,
+      "target": 78,
+      "similarity": 0.422
+    },
+    {
+      "source": 48,
+      "target": 53,
+      "similarity": 0.427
+    },
+    {
+      "source": 48,
+      "target": 59,
+      "similarity": 0.421
+    },
+    {
+      "source": 48,
+      "target": 82,
+      "similarity": 0.467
+    },
+    {
+      "source": 49,
+      "target": 60,
+      "similarity": 0.511
+    },
+    {
+      "source": 49,
+      "target": 61,
+      "similarity": 0.526
+    },
+    {
+      "source": 49,
+      "target": 63,
+      "similarity": 0.531
+    },
+    {
+      "source": 49,
+      "target": 69,
+      "similarity": 0.459
+    },
+    {
+      "source": 49,
+      "target": 70,
+      "similarity": 0.458
+    },
+    {
+      "source": 49,
+      "target": 73,
+      "similarity": 0.466
+    },
+    {
+      "source": 49,
+      "target": 77,
+      "similarity": 0.43
+    },
+    {
+      "source": 49,
+      "target": 78,
+      "similarity": 0.439
+    },
+    {
+      "source": 49,
+      "target": 79,
+      "similarity": 0.474
+    },
+    {
+      "source": 49,
+      "target": 81,
+      "similarity": 0.428
+    },
+    {
+      "source": 49,
+      "target": 82,
+      "similarity": 0.435
+    },
+    {
+      "source": 51,
+      "target": 74,
+      "similarity": 0.524
+    },
+    {
+      "source": 52,
+      "target": 53,
+      "similarity": 0.488
+    },
+    {
+      "source": 52,
+      "target": 57,
+      "similarity": 0.475
+    },
+    {
+      "source": 52,
+      "target": 77,
+      "similarity": 0.429
+    },
+    {
+      "source": 52,
+      "target": 78,
+      "similarity": 0.424
+    },
+    {
+      "source": 53,
+      "target": 56,
+      "similarity": 0.424
+    },
+    {
+      "source": 53,
+      "target": 69,
+      "similarity": 0.437
+    },
+    {
+      "source": 53,
+      "target": 75,
+      "similarity": 0.422
+    },
+    {
+      "source": 53,
+      "target": 77,
+      "similarity": 0.516
+    },
+    {
+      "source": 54,
+      "target": 55,
+      "similarity": 0.6
+    },
+    {
+      "source": 54,
+      "target": 66,
+      "similarity": 0.426
+    },
+    {
+      "source": 54,
+      "target": 78,
+      "similarity": 0.421
+    },
+    {
+      "source": 54,
+      "target": 79,
+      "similarity": 0.466
+    },
+    {
+      "source": 54,
+      "target": 80,
+      "similarity": 0.494
+    },
+    {
+      "source": 54,
+      "target": 82,
+      "similarity": 0.46
+    },
+    {
+      "source": 55,
+      "target": 62,
+      "similarity": 0.439
+    },
+    {
+      "source": 57,
+      "target": 63,
+      "similarity": 0.459
+    },
+    {
+      "source": 57,
+      "target": 64,
+      "similarity": 0.557
+    },
+    {
+      "source": 57,
+      "target": 65,
+      "similarity": 0.637
+    },
+    {
+      "source": 57,
+      "target": 66,
+      "similarity": 0.529
+    },
+    {
+      "source": 57,
+      "target": 67,
+      "similarity": 0.625
+    },
+    {
+      "source": 57,
+      "target": 69,
+      "similarity": 0.488
+    },
+    {
+      "source": 57,
+      "target": 72,
+      "similarity": 0.455
+    },
+    {
+      "source": 57,
+      "target": 77,
+      "similarity": 0.449
+    },
+    {
+      "source": 57,
+      "target": 78,
+      "similarity": 0.434
+    },
+    {
+      "source": 57,
+      "target": 81,
+      "similarity": 0.441
+    },
+    {
+      "source": 59,
+      "target": 62,
+      "similarity": 0.498
+    },
+    {
+      "source": 59,
+      "target": 77,
+      "similarity": 0.451
+    },
+    {
+      "source": 59,
+      "target": 79,
+      "similarity": 0.461
+    },
+    {
+      "source": 59,
+      "target": 82,
+      "similarity": 0.548
+    },
+    {
+      "source": 60,
+      "target": 63,
+      "similarity": 0.423
+    },
+    {
+      "source": 60,
+      "target": 66,
+      "similarity": 0.482
+    },
+    {
+      "source": 60,
+      "target": 69,
+      "similarity": 0.509
+    },
+    {
+      "source": 60,
+      "target": 73,
+      "similarity": 0.421
+    },
+    {
+      "source": 60,
+      "target": 77,
+      "similarity": 0.436
+    },
+    {
+      "source": 60,
+      "target": 79,
+      "similarity": 0.446
+    },
+    {
+      "source": 61,
+      "target": 69,
+      "similarity": 0.471
+    },
+    {
+      "source": 61,
+      "target": 71,
+      "similarity": 0.434
+    },
+    {
+      "source": 61,
+      "target": 81,
+      "similarity": 0.519
+    },
+    {
+      "source": 62,
+      "target": 64,
+      "similarity": 0.493
+    },
+    {
+      "source": 62,
+      "target": 65,
+      "similarity": 0.448
+    },
+    {
+      "source": 62,
+      "target": 66,
+      "similarity": 0.428
+    },
+    {
+      "source": 62,
+      "target": 67,
+      "similarity": 0.429
+    },
+    {
+      "source": 62,
+      "target": 69,
+      "similarity": 0.447
+    },
+    {
+      "source": 62,
+      "target": 71,
+      "similarity": 0.478
+    },
+    {
+      "source": 62,
+      "target": 75,
+      "similarity": 0.505
+    },
+    {
+      "source": 62,
+      "target": 77,
+      "similarity": 0.502
+    },
+    {
+      "source": 62,
+      "target": 78,
+      "similarity": 0.442
+    },
+    {
+      "source": 63,
+      "target": 64,
+      "similarity": 0.503
+    },
+    {
+      "source": 63,
+      "target": 65,
+      "similarity": 0.703
+    },
+    {
+      "source": 63,
+      "target": 66,
+      "similarity": 0.494
+    },
+    {
+      "source": 63,
+      "target": 67,
+      "similarity": 0.476
+    },
+    {
+      "source": 63,
+      "target": 69,
+      "similarity": 0.591
+    },
+    {
+      "source": 63,
+      "target": 70,
+      "similarity": 0.545
+    },
+    {
+      "source": 63,
+      "target": 71,
+      "similarity": 0.677
+    },
+    {
+      "source": 63,
+      "target": 73,
+      "similarity": 0.466
+    },
+    {
+      "source": 63,
+      "target": 77,
+      "similarity": 0.489
+    },
+    {
+      "source": 63,
+      "target": 78,
+      "similarity": 0.457
+    },
+    {
+      "source": 63,
+      "target": 79,
+      "similarity": 0.524
+    },
+    {
+      "source": 63,
+      "target": 80,
+      "similarity": 0.625
+    },
+    {
+      "source": 63,
+      "target": 81,
+      "similarity": 0.45
+    },
+    {
+      "source": 63,
+      "target": 82,
+      "similarity": 0.429
+    },
+    {
+      "source": 64,
+      "target": 65,
+      "similarity": 0.552
+    },
+    {
+      "source": 64,
+      "target": 67,
+      "similarity": 0.502
+    },
+    {
+      "source": 64,
+      "target": 71,
+      "similarity": 0.433
+    },
+    {
+      "source": 65,
+      "target": 66,
+      "similarity": 0.551
+    },
+    {
+      "source": 65,
+      "target": 67,
+      "similarity": 0.541
+    },
+    {
+      "source": 65,
+      "target": 69,
+      "similarity": 0.521
+    },
+    {
+      "source": 65,
+      "target": 71,
+      "similarity": 0.558
+    },
+    {
+      "source": 65,
+      "target": 77,
+      "similarity": 0.478
+    },
+    {
+      "source": 65,
+      "target": 78,
+      "similarity": 0.441
+    },
+    {
+      "source": 65,
+      "target": 79,
+      "similarity": 0.482
+    },
+    {
+      "source": 65,
+      "target": 80,
+      "similarity": 0.425
+    },
+    {
+      "source": 65,
+      "target": 83,
+      "similarity": 0.488
+    },
+    {
+      "source": 66,
+      "target": 67,
+      "similarity": 0.459
+    },
+    {
+      "source": 66,
+      "target": 69,
+      "similarity": 0.502
+    },
+    {
+      "source": 66,
+      "target": 72,
+      "similarity": 0.46
+    },
+    {
+      "source": 66,
+      "target": 73,
+      "similarity": 0.494
+    },
+    {
+      "source": 66,
+      "target": 77,
+      "similarity": 0.546
+    },
+    {
+      "source": 66,
+      "target": 78,
+      "similarity": 0.536
+    },
+    {
+      "source": 66,
+      "target": 79,
+      "similarity": 0.444
+    },
+    {
+      "source": 66,
+      "target": 81,
+      "similarity": 0.43
+    },
+    {
+      "source": 67,
+      "target": 69,
+      "similarity": 0.454
+    },
+    {
+      "source": 67,
+      "target": 78,
+      "similarity": 0.482
+    },
+    {
+      "source": 67,
+      "target": 81,
+      "similarity": 0.446
+    },
+    {
+      "source": 69,
+      "target": 70,
+      "similarity": 0.472
+    },
+    {
+      "source": 69,
+      "target": 71,
+      "similarity": 0.533
+    },
+    {
+      "source": 69,
+      "target": 72,
+      "similarity": 0.421
+    },
+    {
+      "source": 69,
+      "target": 73,
+      "similarity": 0.477
+    },
+    {
+      "source": 69,
+      "target": 77,
+      "similarity": 0.594
+    },
+    {
+      "source": 69,
+      "target": 78,
+      "similarity": 0.528
+    },
+    {
+      "source": 69,
+      "target": 79,
+      "similarity": 0.483
+    },
+    {
+      "source": 69,
+      "target": 80,
+      "similarity": 0.446
+    },
+    {
+      "source": 69,
+      "target": 81,
+      "similarity": 0.576
+    },
+    {
+      "source": 69,
+      "target": 82,
+      "similarity": 0.448
+    },
+    {
+      "source": 69,
+      "target": 83,
+      "similarity": 0.453
+    },
+    {
+      "source": 70,
+      "target": 71,
+      "similarity": 0.649
+    },
+    {
+      "source": 70,
+      "target": 73,
+      "similarity": 0.487
+    },
+    {
+      "source": 70,
+      "target": 75,
+      "similarity": 0.438
+    },
+    {
+      "source": 70,
+      "target": 77,
+      "similarity": 0.52
+    },
+    {
+      "source": 70,
+      "target": 78,
+      "similarity": 0.428
+    },
+    {
+      "source": 70,
+      "target": 79,
+      "similarity": 0.482
+    },
+    {
+      "source": 70,
+      "target": 80,
+      "similarity": 0.583
+    },
+    {
+      "source": 70,
+      "target": 82,
+      "similarity": 0.539
+    },
+    {
+      "source": 71,
+      "target": 75,
+      "similarity": 0.439
+    },
+    {
+      "source": 71,
+      "target": 77,
+      "similarity": 0.537
+    },
+    {
+      "source": 71,
+      "target": 79,
+      "similarity": 0.453
+    },
+    {
+      "source": 71,
+      "target": 80,
+      "similarity": 0.603
+    },
+    {
+      "source": 71,
+      "target": 81,
+      "similarity": 0.428
+    },
+    {
+      "source": 72,
+      "target": 80,
+      "similarity": 0.512
+    },
+    {
+      "source": 72,
+      "target": 81,
+      "similarity": 0.467
+    },
+    {
+      "source": 72,
+      "target": 82,
+      "similarity": 0.42
+    },
+    {
+      "source": 73,
+      "target": 75,
+      "similarity": 0.492
+    },
+    {
+      "source": 73,
+      "target": 77,
+      "similarity": 0.449
+    },
+    {
+      "source": 73,
+      "target": 78,
+      "similarity": 0.592
+    },
+    {
+      "source": 75,
+      "target": 78,
+      "similarity": 0.541
+    },
+    {
+      "source": 77,
+      "target": 78,
+      "similarity": 0.509
+    },
+    {
+      "source": 77,
+      "target": 79,
+      "similarity": 0.469
+    },
+    {
+      "source": 77,
+      "target": 80,
+      "similarity": 0.426
+    },
+    {
+      "source": 77,
+      "target": 81,
+      "similarity": 0.544
+    },
+    {
+      "source": 77,
+      "target": 82,
+      "similarity": 0.501
+    },
+    {
+      "source": 78,
+      "target": 79,
+      "similarity": 0.442
+    },
+    {
+      "source": 78,
+      "target": 81,
+      "similarity": 0.446
+    },
+    {
+      "source": 78,
+      "target": 83,
+      "similarity": 0.458
+    },
+    {
+      "source": 79,
+      "target": 80,
+      "similarity": 0.554
+    },
+    {
+      "source": 79,
+      "target": 81,
+      "similarity": 0.478
+    },
+    {
+      "source": 79,
+      "target": 82,
+      "similarity": 0.551
+    },
+    {
+      "source": 79,
+      "target": 83,
+      "similarity": 0.49
+    },
+    {
+      "source": 80,
+      "target": 81,
+      "similarity": 0.432
+    },
+    {
+      "source": 80,
+      "target": 82,
+      "similarity": 0.552
+    },
+    {
+      "source": 81,
+      "target": 82,
+      "similarity": 0.481
+    }
+  ]
+}
